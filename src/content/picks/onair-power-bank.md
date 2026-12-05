@@ -21,10 +21,10 @@ highlights:
   - 採用固態電池設計
 cautions:
   - 【待補】實際使用後發現的缺點，例如重量、充電速度、發熱
-# affiliate:
-#   label: 前往蝦皮查看
-#   url: https://s.shopee.tw/你的分潤連結
-#   checkedDate: 2026-12-05
+affiliate:
+  label: 到蝦皮看 ONAIR 三代行動電源
+  url: https://s.shopee.tw/7AfQxQm7HB
+  checkedDate: 2026-12-05
 ---
 
 > 【給站長的提醒】下面標「待補」的地方，請換成你自己的實際使用心得、實拍照片與數據。沒用過的部分不要寫成親身體驗。
