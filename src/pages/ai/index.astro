@@ -12,7 +12,7 @@ const groups = Object.entries(aiTopics)
 ---
 
 <Base title="AI 知識" description="用生活的語言講 AI：日常、購物與工作上真的用得到的 AI 小技巧。">
-  <PageHero kicker="AI notes" title="AI 知識" tone="ai" lede="不追艱深術語，只分享真的能用在生活、購物與工作上的 AI 小技巧。">
+  <PageHero kicker="AI 小知識" title="AI 知識" tone="ai" lede="不追艱深術語，只分享真的能用在生活、購物與工作上的 AI 小技巧。">
     <nav class="topics" aria-label="AI 主題">
       {groups.map((g) => <a href={`#${g.key}`}>{g.name}<span>{g.posts.length}</span></a>)}
     </nav>

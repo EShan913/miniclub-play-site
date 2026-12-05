@@ -19,7 +19,7 @@ for (const p of all) counts[p.data.category] = (counts[p.data.category] ?? 0) + 
 ---
 
 <Base title={`${cat.name}｜好物推薦`} description={cat.blurb}>
-  <PageHero kicker="Life picks" title={`${cat.emoji} ${cat.name}`} lede={cat.blurb}>
+  <PageHero kicker="生活好物" title={`${cat.emoji} ${cat.name}`} lede={cat.blurb}>
     <CategoryNav current={category} counts={counts} />
   </PageHero>
   <section class="shell">
