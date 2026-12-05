@@ -4,6 +4,8 @@ description: 這個網站就是和 AI 一步步對話做出來的。從討論需
 pubDate: 2026-12-05
 topic: tools
 level: 入門
+cover: /images/ai/build-website/cover.jpg
+coverAlt: 插畫：一個人托著下巴看著筆電，旁邊的 AI 小機器人正把圖片、影片和商品卡片組合成一個網站
 ---
 
 你現在看到的 MiniClub Play 網站，從規劃、寫程式到上線，幾乎都是和 AI 對話完成的。我們沒有自己寫任何一行程式碼，但每一步都是我們決定的。

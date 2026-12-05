@@ -59,6 +59,8 @@ const ai = defineCollection({
     updatedDate: z.coerce.date().optional(),
     topic: z.string(), // 對應 src/data/site.ts 的 aiTopics key
     level: z.enum(["入門", "進階"]).default("入門"),
+    cover: z.string().optional(), // 封面圖路徑，例如 /images/ai/xxx/cover.jpg（建議 16:9）
+    coverAlt: z.string().optional(),
     draft: z.boolean().default(false),
   }),
 });
