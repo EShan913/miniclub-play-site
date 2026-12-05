@@ -18,10 +18,10 @@ highlights:
   - 【待補】適合年齡與尺寸
 cautions:
   - 【待補】小零件、材質、耐摔程度等需要注意的地方
-# affiliate:
-#   label: 前往蝦皮查看
-#   url: https://s.shopee.tw/你的分潤連結
-#   checkedDate: 2026-12-05
+affiliate:
+  label: 到蝦皮看 EAPAO 合金工程吊車
+  url: https://s.shopee.tw/2gCuDZslE3
+  checkedDate: 2026-12-05
 ---
 
 > 【給站長的提醒】下面標「待補」的地方，請換成你自己的實際使用心得、實拍照片與數據。
@@ -31,6 +31,12 @@ cautions:
 很多孩子對工程車有說不完的興趣：路邊一台吊車在作業，就可以站著看好久。影片記錄的就是這樣的一天：看完真的吊車施工，回家馬上拿出玩具吊車，把剛剛看到的施工現場重播一次。
 
 這種「看到 → 回家重演」的遊戲，能讓孩子把觀察到的東西說出來、做出來，也是親子聊天最自然的開場。
+
+## 影片說明中的另一款玩具
+
+影片說明欄也列出「慣性聲光救援吊車載車」，它與上方 EAPAO 合金工程吊車是不同商品；選購前請確認商品頁的款式與規格。
+
+<a class="btn btn-accent" href="https://s.shopee.tw/1W0wpU9Oat" target="_blank" rel="sponsored noopener noreferrer" aria-label="到蝦皮看慣性聲光救援吊車載車">到蝦皮看慣性聲光救援吊車載車 →</a>
 
 ## 玩具本身
 
