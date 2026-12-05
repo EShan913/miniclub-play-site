@@ -175,6 +175,13 @@ p { margin: 0; text-wrap: pretty; }
 .prose blockquote p { margin: 0; }
 .prose strong { color: var(--ink); }
 .prose img { border-radius: var(--radius); margin-block: 1.6em; }
+.prose figure { margin: 2em 0; }
+.prose figure img {
+  width: 100%; height: auto; margin: 0; border-radius: var(--radius);
+  border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.prose figure.narrow { max-width: 320px; margin-inline: auto; }
+.prose figcaption { margin-top: 12px; font-size: 14.5px; line-height: 1.7; color: var(--muted); text-align: center; }
 .prose code {
   font-size: 0.9em; background: var(--bg-deep); padding: 2px 7px; border-radius: 6px;
 }

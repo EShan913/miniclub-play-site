@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 740" role="img" aria-labelledby="t">
+  <title id="t">請 AI 架設網站的 8 個步驟</title>
+  <style>
+    text { font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif; }
+    .h { font-size: 30px; font-weight: 700; fill: #1b1a17; }
+    .s { font-size: 22px; fill: #6f6a60; }
+    .n { font-size: 20px; font-weight: 800; fill: #fff; }
+  </style>
+  <rect width="720" height="740" rx="28" fill="#f4f1ea"/>
+  <g transform="translate(20 20)">
+    <rect width="330" height="160" rx="22" fill="#fffdf9" stroke="#e2dccf"/>
+    <circle cx="44" cy="46" r="22" fill="#e2552d"/><text class="n" x="44" y="53" text-anchor="middle">1</text>
+    <text class="h" x="26" y="112">先討論需求</text><text class="s" x="26" y="142">說清楚想要什麼</text>
+  </g>
+  <g transform="translate(370 20)">
+    <rect width="330" height="160" rx="22" fill="#fffdf9" stroke="#e2dccf"/>
+    <circle cx="44" cy="46" r="22" fill="#e2552d"/><text class="n" x="44" y="53" text-anchor="middle">2</text>
+    <text class="h" x="26" y="112">AI 安裝工具</text><text class="s" x="26" y="142">Git、Node.js 一次裝好</text>
+  </g>
+  <g transform="translate(20 200)">
+    <rect width="330" height="160" rx="22" fill="#fffdf9" stroke="#e2dccf"/>
+    <circle cx="44" cy="46" r="22" fill="#2f5b4c"/><text class="n" x="44" y="53" text-anchor="middle">3</text>
+    <text class="h" x="26" y="112">自己登入帳號</text><text class="s" x="26" y="142">密碼不交給 AI</text>
+  </g>
+  <g transform="translate(370 200)">
+    <rect width="330" height="160" rx="22" fill="#fffdf9" stroke="#e2dccf"/>
+    <circle cx="44" cy="46" r="22" fill="#2f5b4c"/><text class="n" x="44" y="53" text-anchor="middle">4</text>
+    <text class="h" x="26" y="112">選好維護的架構</text><text class="s" x="26" y="142">內容與版型分開</text>
+  </g>
+  <g transform="translate(20 380)">
+    <rect width="330" height="160" rx="22" fill="#fffdf9" stroke="#e2dccf"/>
+    <circle cx="44" cy="46" r="22" fill="#4a4fd6"/><text class="n" x="44" y="53" text-anchor="middle">5</text>
+    <text class="h" x="26" y="112">AI 寫程式</text><text class="s" x="26" y="142">你看畫面、給回饋</text>
+  </g>
+  <g transform="translate(370 380)">
+    <rect width="330" height="160" rx="22" fill="#fffdf9" stroke="#e2dccf"/>
+    <circle cx="44" cy="46" r="22" fill="#4a4fd6"/><text class="n" x="44" y="53" text-anchor="middle">6</text>
+    <text class="h" x="26" y="112">內容要真實</text><text class="s" x="26" y="142">心得由你提供</text>
+  </g>
+  <g transform="translate(20 560)">
+    <rect width="330" height="160" rx="22" fill="#1b1a17"/>
+    <circle cx="44" cy="46" r="22" fill="#f2c14e"/><text class="n" x="44" y="53" text-anchor="middle" fill="#1b1a17" style="fill:#1b1a17">7</text>
+    <text class="h" x="26" y="112" style="fill:#fffdf9">先改部署設定</text><text class="s" x="26" y="142" style="fill:#b5afa3">再推上 GitHub 上線</text>
+  </g>
+  <g transform="translate(370 560)">
+    <rect width="330" height="160" rx="22" fill="#1b1a17"/>
+    <circle cx="44" cy="46" r="22" fill="#f2c14e"/><text class="n" x="44" y="53" text-anchor="middle" style="fill:#1b1a17">8</text>
+    <text class="h" x="26" y="112" style="fill:#fffdf9">之後只要給資料</text><text class="s" x="26" y="142" style="fill:#b5afa3">AI 寫好、你確認、上線</text>
+  </g>
+</svg>

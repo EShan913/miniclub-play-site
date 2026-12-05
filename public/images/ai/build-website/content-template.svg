@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t">
+  <title id="t">內容與版型分開：文章檔加上版型，自動產生網頁</title>
+  <style>
+    text { font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif; }
+    .h { font-size: 28px; font-weight: 700; fill: #1b1a17; }
+    .s { font-size: 19px; fill: #6f6a60; }
+    .code { font-family: Consolas, "Courier New", monospace; font-size: 15px; fill: #3a3833; }
+    .op { font-size: 44px; font-weight: 800; fill: #e2552d; }
+  </style>
+  <rect width="720" height="400" rx="28" fill="#f4f1ea"/>
+
+  <!-- 文章檔 -->
+  <g transform="translate(24 30)">
+    <text class="h" x="0" y="30">文章檔</text>
+    <text class="s" x="0" y="58">每篇一個，你提供資料</text>
+    <rect y="80" width="196" height="260" rx="16" fill="#fffdf9" stroke="#cfc7b7"/>
+    <text class="code" x="16" y="114">title: 商品開箱</text>
+    <text class="code" x="16" y="142">price: NT$990</text>
+    <text class="code" x="16" y="170">youtube: xxxx</text>
+    <text class="code" x="16" y="198">優點: ……</text>
+    <text class="code" x="16" y="226">缺點: ……</text>
+    <rect x="16" y="248" width="164" height="10" rx="5" fill="#e2dccf"/>
+    <rect x="16" y="268" width="140" height="10" rx="5" fill="#e2dccf"/>
+    <rect x="16" y="288" width="152" height="10" rx="5" fill="#e2dccf"/>
+  </g>
+
+  <text class="op" x="236" y="230" text-anchor="middle">＋</text>
+
+  <!-- 版型 -->
+  <g transform="translate(262 30)">
+    <text class="h" x="0" y="30">版型</text>
+    <text class="s" x="0" y="58">只做一次，全站共用</text>
+    <rect y="80" width="196" height="260" rx="16" fill="#fffdf9" stroke="#cfc7b7" stroke-dasharray="7 6"/>
+    <rect x="16" y="96" width="164" height="70" rx="10" fill="#ebe6dc"/>
+    <rect x="16" y="178" width="120" height="14" rx="7" fill="#e2dccf"/>
+    <rect x="16" y="204" width="76" height="52" rx="8" fill="#dfeae3"/>
+    <rect x="104" y="204" width="76" height="52" rx="8" fill="#fbe3d8"/>
+    <rect x="16" y="272" width="164" height="30" rx="15" fill="#e2dccf"/>
+  </g>
+
+  <text class="op" x="484" y="230" text-anchor="middle">＝</text>
+
+  <!-- 網頁 -->
+  <g transform="translate(510 30)">
+    <text class="h" x="0" y="30">完整網頁</text>
+    <text class="s" x="0" y="58">自動產生</text>
+    <rect y="80" width="186" height="260" rx="16" fill="#fffdf9" stroke="#1b1a17" stroke-width="2"/>
+    <rect x="14" y="96" width="158" height="70" rx="10" fill="#1b1a17"/>
+    <circle cx="93" cy="131" r="16" fill="#e2552d"/>
+    <path d="M88 123 L101 131 L88 139 Z" fill="#fff"/>
+    <rect x="14" y="178" width="118" height="14" rx="7" fill="#1b1a17"/>
+    <rect x="14" y="204" width="72" height="52" rx="8" fill="#dfeae3"/>
+    <rect x="100" y="204" width="72" height="52" rx="8" fill="#fbe3d8"/>
+    <rect x="14" y="272" width="158" height="30" rx="15" fill="#e2552d"/>
+    <text x="93" y="293" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">前往蝦皮查看</text>
+  </g>
+</svg>

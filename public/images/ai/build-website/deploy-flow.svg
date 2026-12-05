@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="t">
+  <title id="t">網站自動更新的流程：修改檔案、存到 GitHub、Cloudflare 自動建置、網站更新</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#1b1a17"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif; }
+    .k { font-size: 18px; font-weight: 800; letter-spacing: 2px; }
+    .h { font-size: 30px; font-weight: 700; fill: #1b1a17; }
+    .s { font-size: 21px; fill: #3a3833; }
+  </style>
+  <rect width="720" height="480" rx="28" fill="#f4f1ea"/>
+
+  <g transform="translate(30 30)">
+    <rect width="300" height="170" rx="22" fill="#fbe3d8"/>
+    <text class="k" x="24" y="40" fill="#a63414">第 1 步</text>
+    <text class="h" x="24" y="92">你 ＋ AI</text>
+    <text class="s" x="24" y="128">新增或修改文章檔</text>
+    <text class="s" x="24" y="156">在自己電腦預覽</text>
+  </g>
+  <g transform="translate(390 30)">
+    <rect width="300" height="170" rx="22" fill="#fffdf9" stroke="#cfc7b7"/>
+    <text class="k" x="24" y="40" fill="#6f6a60">第 2 步</text>
+    <text class="h" x="24" y="92">GitHub</text>
+    <text class="s" x="24" y="128">保存所有檔案</text>
+    <text class="s" x="24" y="156">每次修改都有紀錄</text>
+  </g>
+  <g transform="translate(390 280)">
+    <rect width="300" height="170" rx="22" fill="#dfeae3"/>
+    <text class="k" x="24" y="40" fill="#2f5b4c">第 3 步</text>
+    <text class="h" x="24" y="92">Cloudflare</text>
+    <text class="s" x="24" y="128">偵測到更新</text>
+    <text class="s" x="24" y="156">自動建置網站</text>
+  </g>
+  <g transform="translate(30 280)">
+    <rect width="300" height="170" rx="22" fill="#4a4fd6"/>
+    <text class="k" x="24" y="40" fill="#e4e5fb">第 4 步</text>
+    <text class="h" x="24" y="92" style="fill:#fff">網站更新</text>
+    <text class="s" x="24" y="128" style="fill:#e4e5fb">約 1～2 分鐘</text>
+    <text class="s" x="24" y="156" style="fill:#e4e5fb">訪客看到新內容</text>
+  </g>
+
+  <path d="M338 115 H380" stroke="#1b1a17" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M540 208 V270" stroke="#1b1a17" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M382 365 H340" stroke="#1b1a17" stroke-width="3" fill="none" marker-end="url(#a)"/>
+</svg>

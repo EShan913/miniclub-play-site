@@ -10,7 +10,17 @@ level: 入門
 
 這篇把整個過程整理成一套工作流程，如果你也想有一個自己的網站，可以照著走。
 
+<figure>
+  <img src="/images/ai/build-website/workflow.svg" alt="請 AI 架設網站的 8 個步驟示意圖" width="720" height="740" loading="lazy" />
+  <figcaption>整個流程一張圖看懂：前 6 步把網站做出來，第 7 步上線，第 8 步是之後的日常維護。</figcaption>
+</figure>
+
 ## 先看結果：我們做出了什麼
+
+<figure>
+  <img src="/images/ai/build-website/home-desktop.jpg" alt="MiniClub Play 網站首頁的電腦版畫面" width="1280" height="800" loading="lazy" />
+  <figcaption>網站首頁（電腦版）。左邊是標語，右邊是本週精選、最新短片與 AI 文章。</figcaption>
+</figure>
 
 - 首頁、好物推薦、影片、AI 知識、關於我們等頁面
 - 每篇開箱文自動附上 YouTube 影片、重點總結卡與購買按鈕
@@ -65,6 +75,11 @@ AI 建議改用 **Astro** 這個專門做內容網站的工具。最大的好處
 - 每篇文章就是一個文字檔，填好標題、商品名稱、YouTube 網址
 - 網站會自動產生文章頁、分類頁、首頁卡片
 
+<figure>
+  <img src="/images/ai/build-website/content-template.svg" alt="示意圖：文章檔加上版型，自動產生完整網頁" width="720" height="400" loading="lazy" />
+  <figcaption>內容與版型分開：你只要提供文章檔，排版交給共用的版型。</figcaption>
+</figure>
+
 所以就算以後有上百篇開箱文，也不需要重新排版。
 
 ## 步驟 5：AI 寫程式，你看畫面
@@ -72,6 +87,11 @@ AI 建議改用 **Astro** 這個專門做內容網站的工具。最大的好處
 接下來 AI 一口氣建好整個網站：配色、字型、首頁的格狀版面、開箱文的「重點總結卡」、分潤揭露說明等。
 
 我們做的事只有一件：**看畫面，說感覺**。AI 會在內建瀏覽器開出預覽，自己檢查電腦版和手機版，發現問題就修。例如它發現首頁大標題在某些寬度會把「介紹」拆成兩行，就自己調整了。
+
+<figure class="narrow">
+  <img src="/images/ai/build-website/home-mobile.jpg" alt="MiniClub Play 網站首頁的手機版畫面" width="563" height="1218" loading="lazy" />
+  <figcaption>AI 用手機尺寸檢查過的首頁。大標題剛好兩行，不會被拆開。</figcaption>
+</figure>
 
 上線後我們覺得英文小標題太多，只說了一句「換成中文，但 YouTube 這種專有名詞不用」，AI 就把十幾個地方全部換好。
 
@@ -85,11 +105,21 @@ AI 讀不到 YouTube 影片的畫面，只能讀到影片標題。所以它**沒
 
 它也主動做了分潤揭露：只要文章有蝦皮分潤連結，開頭就會自動出現說明，購買按鈕也會加上搜尋引擎要求的標記。
 
+<figure>
+  <img src="/images/ai/build-website/pick-summary.jpg" alt="開箱文頁面：分潤揭露說明、影片與重點總結卡" width="1280" height="960" loading="lazy" />
+  <figcaption>開箱文頁面：開頭自動出現分潤說明，下方是影片和「適合誰、主要特色、要注意」的重點總結卡。</figcaption>
+</figure>
+
 > 開箱文的價值在於「真的用過」。AI 可以幫你排版、潤稿、整理重點，但心得要是你自己的。
 
 ## 步驟 7：上線前先改部署設定
 
 我們的網站架在 Cloudflare Pages，只要 GitHub 上的檔案一更新，它就會自動把新版放上網路。
+
+<figure>
+  <img src="/images/ai/build-website/deploy-flow.svg" alt="示意圖：修改檔案、存到 GitHub、Cloudflare 自動建置、網站更新" width="720" height="480" loading="lazy" />
+  <figcaption>網站自動更新的流程：只要檔案存到 GitHub，後面全部自動完成。</figcaption>
+</figure>
 
 但新網站需要先「建置」才能使用，所以 AI 提醒我們**順序很重要**：
 
