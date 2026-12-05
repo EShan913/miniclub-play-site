@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="找不到頁面">
+  <section class="shell nf">
+    <p class="big" aria-hidden="true">404</p>
+    <h1 class="section-title">這一頁不見了</h1>
+    <p class="lede">可能是網址打錯，或內容已經搬家。</p>
+    <a class="btn btn-primary" href="/">回到首頁 <span class="arrow">→</span></a>
+  </section>
+</Base>
+
+<style>
+  .nf { display: grid; justify-items: center; text-align: center; gap: 16px; padding-block: 96px; }
+  .big { font-family: var(--font-display); font-size: clamp(6rem, 18vw, 12rem); font-weight: 800; line-height: 1; color: var(--accent); letter-spacing: -0.05em; }
+</style>

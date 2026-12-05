@@ -1,0 +1,63 @@
+---
+import { ytThumb } from "../data/site";
+
+interface Props {
+  id: string;
+  title: string;
+  format?: "short" | "long";
+}
+const { id, title, format = "short" } = Astro.props;
+---
+
+<div class:list={["yt-embed", format]}>
+  <button type="button" class="yt-cover" data-yt-id={id} data-yt-title={title} aria-label={`播放影片：${title}`}>
+    <img src={ytThumb(id)} alt="" loading="lazy" />
+    <span class="yt-play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M8 5.5v13l11-6.5z" /></svg>
+    </span>
+    <span class="yt-label">點擊播放 · YouTube</span>
+  </button>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>("[data-yt-id]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.ytId ?? "";
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      iframe.title = btn.dataset.ytTitle || "YouTube 影片";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      btn.replaceWith(iframe);
+      iframe.focus();
+    });
+  });
+</script>
+
+<style>
+  .yt-embed {
+    position: relative; overflow: hidden; border-radius: var(--radius);
+    background: #111; box-shadow: var(--shadow-lift);
+  }
+  .yt-embed.short { aspect-ratio: 9 / 16; max-height: 78vh; margin-inline: auto; }
+  .yt-embed.long { aspect-ratio: 16 / 9; }
+  .yt-embed :global(iframe), .yt-cover {
+    position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
+  }
+  .yt-cover { padding: 0; cursor: pointer; background: #111; }
+  .yt-cover img { width: 100%; height: 100%; object-fit: cover; opacity: 0.92; transition: opacity 0.3s, transform 0.6s var(--ease); }
+  .yt-cover:hover img { opacity: 1; transform: scale(1.03); }
+  .yt-play {
+    position: absolute; left: 50%; top: 50%; translate: -50% -50%;
+    width: 72px; height: 72px; border-radius: 50%; display: grid; place-items: center;
+    background: rgb(255 255 255 / 92%); color: var(--accent);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 30%); transition: scale 0.3s var(--ease);
+  }
+  .yt-play svg { margin-left: 4px; }
+  .yt-cover:hover .yt-play { scale: 1.08; }
+  .yt-label {
+    position: absolute; left: 14px; bottom: 14px; padding: 6px 12px; border-radius: 999px;
+    background: rgb(0 0 0 / 55%); color: #fff; font-size: 13px; backdrop-filter: blur(6px);
+  }
+</style>

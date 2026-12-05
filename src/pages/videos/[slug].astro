@@ -1,0 +1,85 @@
+---
+import { render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import YouTube from "../../components/YouTube.astro";
+import VideoCard from "../../components/VideoCard.astro";
+import BuyButton from "../../components/BuyButton.astro";
+import { getPicks, getVideos } from "../../lib/content";
+import { formatDate, ytThumb, categoryName } from "../../data/site";
+
+export async function getStaticPaths() {
+  const videos = await getVideos();
+  return videos.map((video) => ({ params: { slug: video.id }, props: { video } }));
+}
+
+const { video } = Astro.props;
+const d = video.data;
+const { Content } = await render(video);
+const pick = d.relatedPick ? (await getPicks()).find((p) => p.id === d.relatedPick) : undefined;
+const more = (await getVideos()).filter((v) => v.id !== video.id).slice(0, 4);
+const watchUrl = d.format === "short" ? `https://www.youtube.com/shorts/${d.youtubeId}` : `https://www.youtube.com/watch?v=${d.youtubeId}`;
+---
+
+<Base title={d.title} description={d.description} image={ytThumb(d.youtubeId)}>
+  <section class="shell watch">
+    <div class="player">
+      <YouTube id={d.youtubeId} title={d.title} format={d.format} />
+    </div>
+    <div class="info">
+      <nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a><span>/</span><a href="/videos/">影片</a></nav>
+      <p class="kicker is-green">{d.format === "short" ? "YouTube Shorts" : "YouTube"} · {formatDate(d.pubDate)}</p>
+      <h1>{d.title}</h1>
+      <div class="prose"><Content /></div>
+
+      {
+        pick && (
+          <a class="pick-link" href={`/picks/${pick.id}/`}>
+            <span class="chip is-accent">{categoryName(pick.data.category)} · 完整開箱</span>
+            <strong>{pick.data.title}</strong>
+            <span class="go">閱讀開箱筆記 →</span>
+          </a>
+        )
+      }
+      {pick && <BuyButton affiliate={pick.data.affiliate} />}
+      <a class="yt-link" href={watchUrl} target="_blank" rel="noopener noreferrer">在 YouTube 觀看原片 ↗</a>
+    </div>
+  </section>
+
+  {
+    more.length > 0 && (
+      <section class="section shell">
+        <div class="section-head">
+          <h2 class="section-title">更多影片</h2>
+          <a class="more-link" href="/videos/">所有影片 →</a>
+        </div>
+        <div class="more">{more.map((v) => <VideoCard video={v} />)}</div>
+      </section>
+    )
+  }
+</Base>
+
+<style>
+  .watch {
+    display: grid; grid-template-columns: minmax(260px, 400px) 1fr; gap: clamp(28px, 5vw, 72px);
+    padding-top: clamp(24px, 4vw, 56px); align-items: start;
+  }
+  .player { position: sticky; top: 96px; }
+  .info { display: grid; gap: 18px; justify-items: start; padding-top: 8px; }
+  .crumbs { display: flex; gap: 8px; font-size: 14px; color: var(--muted); }
+  h1 { font-family: var(--font-serif); font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.6rem); line-height: 1.35; }
+  .prose { font-size: 16.5px; }
+  .pick-link {
+    width: 100%; display: grid; gap: 10px; justify-items: start; padding: 22px 24px;
+    border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);
+    transition: transform 0.3s var(--ease), box-shadow 0.3s;
+  }
+  .pick-link:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+  .pick-link strong { font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.5; }
+  .go { font-weight: 700; color: var(--accent); font-size: 14px; }
+  .yt-link { font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  .more { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  @media (max-width: 820px) {
+    .watch { grid-template-columns: 1fr; }
+    .player { position: static; max-width: 380px; width: 100%; margin-inline: auto; }
+  }
+</style>

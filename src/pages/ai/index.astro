@@ -1,0 +1,46 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import AiCard from "../../components/AiCard.astro";
+import { getAiPosts } from "../../lib/content";
+import { aiTopics } from "../../data/site";
+
+const posts = await getAiPosts();
+const groups = Object.entries(aiTopics)
+  .map(([k, t]) => ({ key: k, name: t.name, posts: posts.filter((p) => p.data.topic === k) }))
+  .filter((g) => g.posts.length);
+---
+
+<Base title="AI 知識" description="用生活的語言講 AI：日常、購物與工作上真的用得到的 AI 小技巧。">
+  <PageHero kicker="AI notes" title="AI 知識" tone="ai" lede="不追艱深術語，只分享真的能用在生活、購物與工作上的 AI 小技巧。">
+    <nav class="topics" aria-label="AI 主題">
+      {groups.map((g) => <a href={`#${g.key}`}>{g.name}<span>{g.posts.length}</span></a>)}
+    </nav>
+  </PageHero>
+  <section class="shell">
+    <div class="panel">
+      <h2 class="visually-hidden">最新文章</h2>
+      {posts.map((p, i) => <AiCard post={p} index={i} />)}
+    </div>
+    {
+      groups.map((g) => (
+        <div class="group" id={g.key}>
+          <h2>{g.name}</h2>
+          {g.posts.map((p) => <AiCard post={p} />)}
+        </div>
+      ))
+    }
+  </section>
+</Base>
+
+<style>
+  .topics { display: flex; gap: 8px; flex-wrap: wrap; }
+  .topics a {
+    display: inline-flex; gap: 8px; align-items: center; padding: 8px 16px; border-radius: 999px;
+    background: var(--ai-soft); color: var(--ai); font-weight: 600; font-size: 14.5px;
+  }
+  .topics span { font-size: 12px; opacity: 0.7; }
+  .panel { background: var(--ai-soft); border-radius: var(--radius-lg); padding: clamp(16px, 3vw, 40px); }
+  .group { margin-top: 56px; scroll-margin-top: 100px; }
+  .group h2 { font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 8px; }
+</style>

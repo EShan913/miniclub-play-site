@@ -1,0 +1,22 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import CategoryNav from "../../components/CategoryNav.astro";
+import PickCard from "../../components/PickCard.astro";
+import { getPicks } from "../../lib/content";
+
+const picks = await getPicks();
+const counts: Record<string, number> = {};
+for (const p of picks) counts[p.data.category] = (counts[p.data.category] ?? 0) + 1;
+---
+
+<Base title="好物推薦" description="MiniClub Play 的生活好物開箱：3C 隨身、親子玩具、居家生活與戶外出遊。">
+  <PageHero kicker="Life picks" title="好物推薦" lede="每一篇都有影片、重點整理、適合誰與要注意的地方。含分潤連結的文章會清楚標示。">
+    <CategoryNav counts={counts} />
+  </PageHero>
+  <section class="shell">
+    <div class="grid-3">
+      {picks.map((p) => <div class="reveal"><PickCard pick={p} /></div>)}
+    </div>
+  </section>
+</Base>

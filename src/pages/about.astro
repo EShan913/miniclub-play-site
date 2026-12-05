@@ -1,0 +1,37 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHero from "../components/PageHero.astro";
+import { site } from "../data/site";
+---
+
+<Base title="關於" description="MiniClub Play 是什麼、我們怎麼挑選與撰寫好物推薦。">
+  <PageHero kicker="About" title="關於 MiniClub Play" lede="一個把短影片裡的好物，整理成完整筆記的地方。" />
+  <section class="shell about">
+    <div class="prose">
+      <p>短影片很適合「第一眼的心動」，但看完很快就被下一支沖走：那個東西叫什麼？適合我嗎？有沒有缺點？在哪裡買？</p>
+      <p>MiniClub Play 想把這些答案留下來。每一支影片都有固定網址，每一個推薦的好物都有一篇開箱筆記，整理適合誰、主要特色，以及需要注意的地方。</p>
+      <p>除了生活好物，我們也分享 AI 的生活應用：怎麼用 AI 幫忙做功課、比較商品、整理資訊，以及怎麼查證 AI 的回答。</p>
+      <h2>我們的原則</h2>
+      <ul>
+        <li><strong>只寫用過的。</strong>沒有實際使用過的商品，不會寫成開箱心得。</li>
+        <li><strong>分潤清楚標示。</strong>含分潤連結的文章，開頭與連結旁都會說明。</li>
+        <li><strong>優缺點都寫。</strong>每篇都有「要注意」，幫你判斷值不值得。</li>
+      </ul>
+    </div>
+    <aside class="card-cta">
+      <p class="kicker is-accent">Follow us</p>
+      <h2>在 YouTube 追蹤最新短片</h2>
+      <a class="btn btn-accent" href={site.youtube} target="_blank" rel="noopener noreferrer">@miniclub_play <span class="arrow">→</span></a>
+    </aside>
+  </section>
+</Base>
+
+<style>
+  .about { display: grid; grid-template-columns: minmax(0, 680px) 320px; gap: clamp(32px, 6vw, 88px); }
+  .card-cta {
+    align-self: start; position: sticky; top: 100px; display: grid; gap: 14px; justify-items: start;
+    padding: 28px; border-radius: var(--radius-lg); background: var(--accent-soft);
+  }
+  .card-cta h2 { font-family: var(--font-serif); font-size: 1.4rem; }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; } .card-cta { position: static; } }
+</style>

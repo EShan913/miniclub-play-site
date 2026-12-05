@@ -1,0 +1,22 @@
+---
+interface Props {
+  kicker: string;
+  title: string;
+  lede?: string;
+  tone?: "accent" | "green" | "ai";
+}
+const { kicker, title, lede, tone = "accent" } = Astro.props;
+---
+
+<section class:list={["page-hero shell", tone]}>
+  <p class:list={["kicker", `is-${tone}`]}>{kicker}</p>
+  <h1 class="display">{title}</h1>
+  {lede && <p class="lede">{lede}</p>}
+  <slot />
+</section>
+
+<style>
+  .page-hero { padding-block: clamp(40px, 6vw, 80px) clamp(24px, 3vw, 40px); display: grid; gap: 16px; }
+  .display { font-size: clamp(2.2rem, 1.4rem + 3.4vw, 4rem); }
+  .lede { max-width: 620px; }
+</style>

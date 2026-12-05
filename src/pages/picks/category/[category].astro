@@ -1,0 +1,44 @@
+---
+import Base from "../../../layouts/Base.astro";
+import PageHero from "../../../components/PageHero.astro";
+import CategoryNav from "../../../components/CategoryNav.astro";
+import PickCard from "../../../components/PickCard.astro";
+import { getPicks } from "../../../lib/content";
+import { categories } from "../../../data/site";
+
+export function getStaticPaths() {
+  return Object.keys(categories).map((category) => ({ params: { category } }));
+}
+
+const { category } = Astro.params as { category: string };
+const cat = categories[category];
+const all = await getPicks();
+const picks = all.filter((p) => p.data.category === category);
+const counts: Record<string, number> = {};
+for (const p of all) counts[p.data.category] = (counts[p.data.category] ?? 0) + 1;
+---
+
+<Base title={`${cat.name}｜好物推薦`} description={cat.blurb}>
+  <PageHero kicker="Life picks" title={`${cat.emoji} ${cat.name}`} lede={cat.blurb}>
+    <CategoryNav current={category} counts={counts} />
+  </PageHero>
+  <section class="shell">
+    {
+      picks.length ? (
+        <div class="grid-3">{picks.map((p) => <div class="reveal"><PickCard pick={p} /></div>)}</div>
+      ) : (
+        <div class="empty">
+          <p>這個分類的開箱正在準備中，先去看看其他好物吧。</p>
+          <a class="btn btn-primary" href="/picks/">看全部好物 →</a>
+        </div>
+      )
+    }
+  </section>
+</Base>
+
+<style>
+  .empty {
+    display: grid; gap: 18px; justify-items: start; padding: 40px; border-radius: var(--radius);
+    border: 1px dashed var(--line-strong); color: var(--muted);
+  }
+</style>

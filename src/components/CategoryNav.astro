@@ -1,0 +1,28 @@
+---
+import { categories } from "../data/site";
+interface Props { current?: string; counts: Record<string, number> }
+const { current, counts } = Astro.props;
+const total = Object.values(counts).reduce((a, b) => a + b, 0);
+---
+
+<nav class="cat-nav" aria-label="好物分類">
+  <a href="/picks/" aria-current={!current ? "page" : undefined}>全部 <span>{total}</span></a>
+  {
+    Object.entries(categories).map(([k, c]) => (
+      <a href={`/picks/category/${k}/`} aria-current={current === k ? "page" : undefined}>
+        {c.emoji} {c.name} <span>{counts[k] ?? 0}</span>
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .cat-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+  a {
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
+    border: 1px solid var(--line-strong); font-size: 14.5px; font-weight: 500; transition: background 0.2s;
+  }
+  a:hover { background: var(--surface); }
+  a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+  span { font-family: var(--font-display); font-size: 12px; opacity: 0.6; }
+</style>

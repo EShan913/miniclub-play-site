@@ -1,0 +1,21 @@
+---
+interface Props {
+  affiliate?: { label: string; url: string; checkedDate?: Date };
+  block?: boolean;
+}
+const { affiliate, block = false } = Astro.props;
+---
+
+{
+  affiliate ? (
+    <a class:list={["btn btn-accent", { block }]} href={affiliate.url} target="_blank" rel="sponsored noopener noreferrer">
+      {affiliate.label} <span class="arrow">→</span>
+    </a>
+  ) : (
+    <span class:list={["btn btn-ghost", { block }]} aria-disabled="true">購買連結整理中</span>
+  )
+}
+
+<style>
+  .block { width: 100%; }
+</style>
