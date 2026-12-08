@@ -1,0 +1,32 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { formatDate, readingMinutes } from "../data/site";
+
+interface Props { guide: CollectionEntry<"guides"> }
+const { guide } = Astro.props;
+const d = guide.data;
+---
+
+<article class="card guide-card">
+  {d.cover && <div class="media"><img src={d.cover} alt="" loading="lazy" width="1600" height="900" /></div>}
+  <div class="body">
+    <p class="meta"><span class="chip is-green">生活指南</span><span>約 {readingMinutes(guide.body)} 分鐘</span></p>
+    <h3><a class="stretched" href={`/guides/${guide.id}/`}>{d.title}</a></h3>
+    <p class="desc">{d.description}</p>
+    <span class="go">閱讀指南 <span aria-hidden="true">→</span></span>
+    <time datetime={d.pubDate.toISOString()}>{formatDate(d.pubDate)}</time>
+  </div>
+</article>
+
+<style>
+  .guide-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .media { aspect-ratio: 16 / 10; }
+  .media img { width: 100%; height: 100%; object-fit: cover; }
+  .body { padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+  h3 { font-family: var(--font-serif); font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2rem); }
+  .desc { color: var(--ink-soft); font-size: 15.5px; }
+  .go { margin-top: auto; font-weight: 700; color: var(--green); }
+  time { font-size: 13px; color: var(--muted); }
+  @media (max-width: 720px) { .guide-card { grid-template-columns: 1fr; } }
+</style>
