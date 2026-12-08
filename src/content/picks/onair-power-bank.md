@@ -33,7 +33,7 @@ affiliate:
 賣場描述稱 K1，選項包含「一般鋰電池」及標示「固態防爆電池」的不同顏色版本。商品標題不能代替購物車裡實際選中的款式；「防爆」是賣場用語，不是本站提供的安全保證。若在意電芯種類，結帳前請核對選項名稱、包裝和機身標示。
 
 <figure>
-  <img src="/images/editorial/onair-capacity.svg" alt="ONAIR 賣場的容量描述寫一萬毫安時，屬性欄寫五千至一萬毫安時，額定容量待確認" width="960" height="540" loading="lazy" />
+  <img src="/images/editorial/onair-capacity.svg?v=20261208b" alt="ONAIR 賣場的容量描述寫一萬毫安時，屬性欄寫五千至一萬毫安時，額定容量待確認" width="960" height="540" loading="lazy" />
   <figcaption>同一賣場的容量欄位不一致，這張圖只整理標示差異，不能當成實測續航。</figcaption>
 </figure>
 
