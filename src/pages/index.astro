@@ -139,8 +139,8 @@ const featuredImg = featured?.data.cover ?? (featured?.data.youtubeId ? ytThumb(
   <section class="shell promise">
     <div class="reveal">
       <span class="p-num">01</span>
-      <h3>只寫用過的</h3>
-      <p>沒有實際用過的東西，不會寫成開箱心得。</p>
+      <h3>來源分開寫</h3>
+      <p>影片觀察、賣場標示與尚待核實的資訊分開說明。</p>
     </div>
     <div class="reveal">
       <span class="p-num">02</span>
@@ -149,8 +149,8 @@ const featuredImg = featured?.data.cover ?? (featured?.data.youtubeId ? ytThumb(
     </div>
     <div class="reveal">
       <span class="p-num">03</span>
-      <h3>優點缺點都說</h3>
-      <p>每篇都有「適合誰」與「要注意」，幫你判斷值不值得。</p>
+      <h3>購買前有依據</h3>
+      <p>列出適用情境與待核對規格，方便比對所選款式。</p>
     </div>
   </section>
 </Base>
@@ -220,7 +220,7 @@ const featuredImg = featured?.data.cover ?? (featured?.data.youtubeId ? ytThumb(
   }
 
   /* ---------- categories ---------- */
-  .cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px; }
+  .cats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
   .cat {
     display: flex; gap: 14px; align-items: center; padding: 18px 20px; border-radius: var(--radius);
     background: var(--bg-deep); transition: background 0.25s, transform 0.25s var(--ease);
