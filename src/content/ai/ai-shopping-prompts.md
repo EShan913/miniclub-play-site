@@ -9,6 +9,11 @@ level: 入門
 
 AI 很適合把商品頁的長篇文字整理成比較表，但它可能混淆不同款式、把行銷詞當規格，或引用過時價格。用它來縮小選擇範圍之前，先把需求與資料來源分開。
 
+<figure>
+  <img src="/images/editorial/ai-shopping-flow.svg" alt="商品比較四步驟：寫需求、貼同款資料、比較並標疑點、回原頁核對" width="960" height="600" loading="lazy" />
+  <figcaption>把 AI 當整理助手：先把資料交代清楚，最後仍要回原始商品頁核對。</figcaption>
+</figure>
+
 ## 第一步：說清楚使用情境
 
 「哪顆行動電源最好？」沒有共同標準。改問：
