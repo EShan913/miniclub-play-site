@@ -27,6 +27,11 @@ affiliate:
 
 [原影片](https://www.youtube.com/shorts/cHkVvd152_4)把路邊看到的吊車施工帶進居家遊戲。影片說明欄連到兩款不同玩具：EAPAO CT1052 是較小的工程吊車；另一款是慣性聲光救援載車。以下尺寸與功能均依各自蝦皮賣場標示，沒有拿其中一款的規格套用另一款，也沒有把遊戲情境當作耐用度測試。
 
+<figure>
+  <img src="/images/editorial/toy-crane-compare.svg" alt="CT1052 合金工程吊車與聲光救援載車的尺寸、材質和電池需求對照" width="960" height="590" loading="lazy" />
+  <figcaption>兩款商品來自不同連結，圖中尺寸與功能依各自賣場標示；購買前仍須核對選定款式。</figcaption>
+</figure>
+
 ## EAPAO CT1052 合金工程吊車
 
 [CT1052 原商品頁](https://s.shopee.tw/2gCuDZslE3)列商品 15 × 5 × 9 公分、外盒 20 × 8 × 8 公分，材質為合金加塑膠。賣場描述吊臂可升降、旋轉與伸縮，側邊支架可展開；電池欄列 LR41 × 3 測試電池，檢驗號碼欄填 BSMI M33836。
