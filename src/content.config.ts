@@ -75,6 +75,8 @@ const guides = defineCollection({
     updatedDate: z.coerce.date().optional(),
     cover: z.string().optional(),
     coverAlt: z.string().optional(),
+    socialImage: z.string().optional(),
+    quickFacts: z.array(z.object({ label: z.string(), value: z.string(), href: z.string() })).optional(),
     draft: z.boolean().default(false),
   }),
 });
