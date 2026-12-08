@@ -10,7 +10,7 @@ level: 入門
 AI 能快速整理資料，但回答流暢不等於事實正確。它可能記錯數字、混用不同版本的規定，甚至把來源連結配到不支持那句話的頁面。[OpenAI 的說明](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth) 也提醒，ChatGPT 可能產生看似可信但不正確的內容。以下是一套適合日常查證的做法。
 
 <figure>
-  <img src="/images/editorial/ai-fact-check.svg" alt="查證 AI 回答的四個檢查點：拆主張、找原始來源、核對範圍、寫清楚結論" width="960" height="600" loading="lazy" />
+  <img src="/images/editorial/ai-fact-check.svg?v=20261208b" alt="查證 AI 回答的四個檢查點：拆主張、找原始來源、核對範圍、寫清楚結論" width="960" height="600" loading="lazy" />
   <figcaption>每個具體數字或結論都要找到能支持它的原始資料。</figcaption>
 </figure>
 
