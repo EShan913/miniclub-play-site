@@ -24,20 +24,9 @@ const related = all
 const video = (await getVideos()).find((v) => v.data.relatedPick === pick.id);
 const image = d.cover ?? (d.youtubeId ? ytThumb(d.youtubeId) : undefined);
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Review",
-  name: d.title,
-  datePublished: d.pubDate.toISOString(),
-  itemReviewed: { "@type": "Product", name: d.product.name, ...(d.product.brand && { brand: { "@type": "Brand", name: d.product.brand } }) },
-  author: { "@type": "Organization", name: "MiniClub Play" },
-  reviewBody: d.description,
-};
 ---
 
 <Base title={d.title} description={d.description} image={image} type="article">
-  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
-
   <article>
     <header class="shell head">
       <nav class="crumbs" aria-label="麵包屑">
