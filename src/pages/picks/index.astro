@@ -10,7 +10,7 @@ const counts: Record<string, number> = {};
 for (const p of picks) counts[p.data.category] = (counts[p.data.category] ?? 0) + 1;
 ---
 
-<Base title="好物推薦" description="MiniClub Play 的生活好物開箱：3C 隨身、親子玩具、居家生活與戶外出遊。">
+<Base title="好物推薦" description="MiniClub Play 的好物筆記：目前整理 3C 隨身與親子玩具，附影片、來源與購買前注意事項。">
   <PageHero kicker="生活好物" title="好物推薦" lede="每一篇都有影片、重點整理、適合誰與要注意的地方。含分潤連結的文章會清楚標示。">
     <CategoryNav counts={counts} />
   </PageHero>
