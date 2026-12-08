@@ -2,7 +2,7 @@ export const site = {
   name: "MiniClub Play",
   tagline: "生活好物 × 影片開箱 × AI 小知識",
   description:
-    "MiniClub Play 的生活好物開箱、YouTube 影片與 AI 知識分享。只寫實際用過的東西，分潤連結一律清楚標示。",
+    "MiniClub Play 的生活好物開箱、YouTube 影片與 AI 知識分享。依影片與可核對的商品資料整理選物筆記，分潤連結清楚標示。",
   youtube: "https://www.youtube.com/@miniclub_play",
 };
 
@@ -10,8 +10,6 @@ export const site = {
 export const categories: Record<string, { name: string; blurb: string; emoji: string }> = {
   "tech-gear": { name: "3C 隨身", blurb: "行動電源、充電線與每天帶出門的小幫手", emoji: "🔋" },
   "kids-toys": { name: "親子玩具", blurb: "孩子玩得久、大人也看得順眼的玩具", emoji: "🧸" },
-  home: { name: "居家生活", blurb: "讓家裡更順手的日常用品", emoji: "🏠" },
-  outdoor: { name: "戶外出遊", blurb: "出門玩、旅行用得到的好物", emoji: "⛺" },
 };
 
 // AI 主題：新增主題只要在這裡加一行
