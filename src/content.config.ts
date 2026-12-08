@@ -65,4 +65,18 @@ const ai = defineCollection({
   }),
 });
 
-export const collections = { picks, videos, ai };
+// 生活指南：獨立於商品開箱與 AI 教學
+const guides = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/guides" }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    cover: z.string().optional(),
+    coverAlt: z.string().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { picks, videos, ai, guides };
