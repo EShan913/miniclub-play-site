@@ -5,7 +5,7 @@ pubDate: 2026-12-10
 topic: tools
 level: 進階
 cover: /images/ai/colab-image-to-video/cover.jpg
-coverAlt: 插畫：創作者看著筆電，一張圖片從螢幕延伸成一格格的影片畫面
+coverAlt: 水彩插畫：創作者在筆電前，螢幕上手捧蓮花燈的小沙彌延伸成一格格影片底片
 ---
 
 我們在做一支音樂 MV，有 6 個鏡頭要把 AI 畫好的圖變成會動的影片。原本用的線上工具點數用完了，最後改在 Google Colab 上跑開源模型 **Wan 2.2**，6 段一個晚上就做完。
