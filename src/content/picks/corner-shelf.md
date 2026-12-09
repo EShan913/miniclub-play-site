@@ -28,7 +28,7 @@ affiliate:
 浴室最常被浪費的就是牆角：洗髮精、沐浴乳、牙刷杯擠在檯面或地上，打掃時還要一罐一罐搬開。這次開箱的是一款**不鏽鋼轉角置物架**，[原影片](https://www.youtube.com/shorts/_tN9CVOrfyY)從拆箱、組裝到擺進角落都是實拍。以下內容分成兩種：**影片裡看得到的**，以及**賣場或字幕標示的**；沒有長期使用或承重實測。
 
 <figure>
-  <img src="/images/editorial/corner-shelf-parts.jpg" alt="攤在地上的不鏽鋼管柱與網狀轉角層架零件" width="607" height="1080" loading="lazy" />
+  <img src="/images/editorial/corner-shelf-parts-crop.jpg" alt="攤在地上的不鏽鋼管柱與網狀轉角層架零件" width="607" height="585" loading="lazy" />
   <figcaption>開箱時的零件：分段的不鏽鋼管柱和三角形網狀層架。</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ affiliate:
 - **組裝方式**：影片中是用手旋緊零件完成，實際是否附工具或需要螺絲，請以收到的包裝為準。
 
 <figure>
-  <img src="/images/editorial/corner-shelf-assembly.jpg" alt="組裝到一半的轉角置物架，旁邊是紙箱" width="607" height="1080" loading="lazy" />
+  <img src="/images/editorial/corner-shelf-assembly-crop.jpg" alt="組裝到一半的轉角置物架，旁邊是紙箱" width="607" height="585" loading="lazy" />
   <figcaption>組裝中途：層架一層層往上加，三層或四層可依空間選擇。</figcaption>
 </figure>
 
@@ -51,6 +51,11 @@ affiliate:
 | --- | --- |
 | 三層 | 約 30.5 × 23.5 × 76.5 cm |
 | 四層 | 約 30.5 × 23.5 × 107 cm |
+
+賣場描述也是同樣的尺寸。另外幾點賣場有寫、沒寫的地方：
+
+- <strong>有寫</strong>：每層附掛勾，底部腳墊可以微調高度；黑色、不鏽鋼原色兩種。
+- <strong>沒寫</strong>：不鏽鋼的等級（例如 304 或 201）、每層可以承重幾公斤、要不要鎖在牆上。需要的話，下單前可以先問賣家。
 
 尺寸可能略有誤差。簡單的挑法：
 
