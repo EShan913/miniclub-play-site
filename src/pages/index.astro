@@ -3,12 +3,14 @@ import Base from "../layouts/Base.astro";
 import PickCard from "../components/PickCard.astro";
 import VideoCard from "../components/VideoCard.astro";
 import AiCard from "../components/AiCard.astro";
-import { getPicks, getVideos, getAiPosts } from "../lib/content";
+import GuideCard from "../components/GuideCard.astro";
+import { getPicks, getVideos, getAiPosts, getGuides } from "../lib/content";
 import { categories, categoryName, ytThumb, site } from "../data/site";
 
 const picks = await getPicks();
 const videos = await getVideos();
 const aiPosts = await getAiPosts();
+const guides = await getGuides();
 
 const featured = picks.find((p) => p.data.featured) ?? picks[0];
 const otherPicks = picks.filter((p) => p !== featured).slice(0, 6);
@@ -134,6 +136,20 @@ const featuredImg = featured?.data.cover ?? (featured?.data.youtubeId ? ytThumb(
       </div>
     </div>
   </section>
+
+  <!-- ============ LIFE GUIDES ============ -->
+  {guides.length > 0 && (
+    <section class="section shell" aria-label="生活指南">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker is-green">親子出行 · 生活紀錄</p>
+          <h2 class="section-title">走過一次，寫給下次出門的人</h2>
+        </div>
+        <a class="more-link" href="/guides/">所有生活指南 →</a>
+      </div>
+      {guides.slice(0, 1).map((guide) => <div class="reveal"><GuideCard guide={guide} /></div>)}
+    </section>
+  )}
 
   <!-- ============ PROMISE ============ -->
   <section class="shell promise">

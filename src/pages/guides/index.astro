@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import GuideCard from "../../components/GuideCard.astro";
+import { getGuides } from "../../lib/content";
+
+const guides = await getGuides();
+---
+
+<Base title="生活指南" description="親子出行與日常生活的實際經驗，附上可核對的官方資訊與簡單圖解。">
+  <PageHero kicker="親子出行 · 生活紀錄" title="生活指南" tone="green" lede="我們走過的路、問過的問題，整理成下一次出門前找得到的筆記。" />
+  <section class="shell list" aria-label="生活指南文章">
+    {guides.map((guide) => <GuideCard guide={guide} />)}
+  </section>
+</Base>
+
+<style>
+  .list { display: grid; gap: 24px; padding-bottom: 32px; }
+</style>

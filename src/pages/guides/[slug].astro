@@ -1,0 +1,104 @@
+---
+import { render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { getGuides } from "../../lib/content";
+import { formatDate, readingMinutes } from "../../data/site";
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
+}
+
+const { guide } = Astro.props;
+const d = guide.data;
+const { Content, headings } = await render(guide);
+const toc = headings.filter((heading) => heading.depth === 2);
+const ogImage = d.socialImage || d.cover ? new URL(d.socialImage ?? d.cover!, Astro.site).href : undefined;
+const articleUrl = new URL(Astro.url.pathname, Astro.site).href;
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: d.title,
+  description: d.description,
+  mainEntityOfPage: articleUrl,
+  url: articleUrl,
+  datePublished: d.pubDate.toISOString(),
+  dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
+  inLanguage: "zh-Hant",
+  author: { "@type": "Organization", name: "MiniClub Play" },
+  publisher: { "@type": "Organization", name: "MiniClub Play" },
+  ...(ogImage ? { image: ogImage } : {}),
+};
+---
+
+<Base title={d.title} description={d.description} type="article" image={ogImage}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(articleSchema).replace(/</g, "\\u003c")} />
+  <article>
+    <header class="head">
+      <div class="shell inner">
+        <nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a><span>/</span><a href="/guides/">生活指南</a></nav>
+        <p class="meta"><span class="chip is-green">生活指南</span><span>閱讀約 {readingMinutes(guide.body)} 分鐘</span></p>
+        <h1>{d.title}</h1>
+        <p class="lede">{d.description}</p>
+        <p class="date"><time datetime={d.pubDate.toISOString()}>{formatDate(d.pubDate)}</time>{d.updatedDate && <span> · 更新於 {formatDate(d.updatedDate)}</span>}</p>
+        {d.quickFacts && <nav class="quick-facts" aria-label="本篇重點">{d.quickFacts.map((fact) => <a href={fact.href}><span>{fact.label}</span><strong>{fact.value}</strong><span aria-hidden="true">↗</span></a>)}</nav>}
+        {d.cover && <figure class="cover"><img src={d.cover} alt={d.coverAlt ?? ""} width="1600" height="900" fetchpriority="high" /></figure>}
+      </div>
+    </header>
+    <div class="shell body-wrap">
+      {toc.length > 1 && <aside class="toc" aria-label="文章目錄"><p class="kicker is-green">目錄</p><ol>{toc.map((heading) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></aside>}
+      <div class="prose guide-prose"><Content /></div>
+    </div>
+  </article>
+  <div class="shell back"><a class="more-link" href="/guides/">← 返回生活指南</a></div>
+</Base>
+
+<style>
+  :global(.site-header) { background: var(--bg) !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .head {
+    background: var(--green); color: #fff; border-radius: var(--radius-lg);
+    margin: 12px clamp(8px, 1.5vw, 20px) 0;
+    padding-block: clamp(40px, 6vw, 80px); overflow: hidden;
+  }
+  .inner { max-width: 900px; display: grid; gap: 16px; }
+  .crumbs { display: flex; gap: 9px; font-size: 14px; color: #dcece1; }
+  .meta { display: flex; gap: 12px; align-items: center; font-size: 14px; color: #dcece1; flex-wrap: wrap; }
+  .meta .chip { background: #fff; }
+  h1 { font-family: var(--font-serif); font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.25; }
+  .lede { font-size: 1.08rem; color: #edf5ee; }
+  .date { font-size: 14px; color: #dcece1; }
+  .quick-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .quick-facts a { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid #d8e6db; border-radius: 16px; background: #fffdf9; color: var(--ink); }
+  .quick-facts a:hover, .quick-facts a:focus-visible { background: #eaf3ec; }
+  .quick-facts a span:first-child { font-size: 13px; font-weight: 700; color: var(--green); }
+  .quick-facts a strong { font-size: 15px; line-height: 1.45; }
+  .quick-facts a span:last-child { color: var(--green); justify-self: end; }
+  .cover { margin: 14px 0 0; }
+  .cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-lift); }
+  .body-wrap {
+    display: grid; grid-template-columns: 210px minmax(0, 720px);
+    gap: clamp(32px, 5vw, 80px); justify-content: center;
+    padding-top: clamp(40px, 5vw, 72px);
+  }
+  .toc { position: sticky; top: 100px; align-self: start; }
+  .toc ol { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 9px; font-size: 14.5px; }
+  .toc li { border-left: 3px solid var(--green-soft); padding-left: 12px; }
+  .toc a:hover { color: var(--green); }
+  .guide-prose :global(blockquote) { background: var(--green-soft); }
+  .guide-prose :global(li::marker) { color: var(--green); }
+  .guide-prose :global(h2) { scroll-margin-top: 100px; }
+  .guide-prose :global(.guide-cta) { display: inline-block; padding: 12px 18px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; border: 0; }
+  .guide-prose :global(.guide-cta:hover) { background: #234739; }
+  .guide-prose :global(.guide-flow-card) { max-width: 560px; margin-inline: auto; }
+  .guide-prose :global(.guide-flow-card img) { margin: 0; width: 100%; }
+  .back { padding-top: 48px; }
+  .body-wrap:not(:has(.toc)) { grid-template-columns: minmax(0, 720px); }
+  @media (max-width: 900px) {
+    .body-wrap { grid-template-columns: 1fr; }
+    .toc { position: static; padding: 20px; border-radius: var(--radius); background: var(--green-soft); }
+  }
+  @media (max-width: 600px) {
+    .quick-facts { grid-template-columns: 1fr; }
+    .quick-facts a { grid-template-columns: 80px minmax(0, 1fr) auto; align-items: center; padding: 10px 14px; }
+  }
+</style>

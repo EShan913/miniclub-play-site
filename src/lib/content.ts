@@ -13,3 +13,7 @@ export async function getVideos() {
 export async function getAiPosts() {
   return (await getCollection("ai", (e) => !e.data.draft)).sort(byDate);
 }
+
+export async function getGuides() {
+  return (await getCollection("guides", (e) => !e.data.draft)).sort(byDate);
+}
