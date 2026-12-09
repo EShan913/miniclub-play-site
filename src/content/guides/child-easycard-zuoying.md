@@ -72,6 +72,44 @@ quickFacts:
 
 到[記名申辦進度查詢](https://ezweb.easycard.com.tw/eccl2/apply%21Inquire.action)，輸入悠遊卡外觀卡號和驗證碼，就能看記名進度和身分優惠效期。
 
+<span id="child-fares"></span>
+## 孩子搭車怎麼算票？台鐵、公車、捷運、輕軌一次看
+
+四種交通工具的兒童規定不一樣：台鐵看身高也看年齡，高雄公車看年齡，高雄捷運和輕軌只有未滿 6 歲免費。以下是我們 2026 年 12 月查的官方規定。
+
+### 台鐵：看身高，也看年齡
+
+依[台鐵旅客運送契約](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572eb3f941795&subCode=8ae4cac3756b7b41017573ea6f5d195a&lang=zh_TW)：
+
+- <strong>未滿 115 公分</strong>：免費。
+- <strong>滿 115 公分、未滿 6 歲</strong>：出示身分證件，一樣免費。
+- <strong>115 到未滿 150 公分</strong>：買孩童票，是全票的一半。
+- <strong>滿 150 公分、未滿 12 歲</strong>：出示身分證件，還是可以買孩童票。
+- <strong>滿 12 歲</strong>：不論身高，都買全票。
+- <strong>免費的孩子</strong>：要由買全票的大人帶，每位大人最多帶 2 位，超過的要買孩童票。免費兒童沒有座位，想坐對號座位也要買孩童票。
+
+年齡以搭車當天計算。用孩童票可能會被查證件，孩子的健保卡就可以。
+
+### 高雄市區公車：看年齡
+
+依高雄市的[市區公車段次票價說明](https://www.ubus.com.tw/UrbanBus/UrbanBusNews/26070301/20260701_SectionalFareExplanation.pdf)（2026 年 7 月 1 日起）：
+
+- <strong>未滿 6 歲</strong>：免費，每位乘客最多帶 2 位，超過的算半票。
+- <strong>6 歲以上、未滿 12 歲</strong>：半票 8 元（全票 15 元）。投現的話要主動出示證件。
+- <strong>刷卡扣半票</strong>：說明裡列的是高雄兒童卡（國小數位學生證）和其他半票優惠卡。兒童優待悠遊卡實際扣多少，上車刷卡時看驗票機螢幕最準。
+
+### 高雄捷運：未滿 6 歲免費，其他原價
+
+依[高雄捷運旅客須知](https://www.krtc.com.tw/Guide/regulations?id=ae2699c603ab44e1ababb4708383f22e)：
+
+- <strong>未滿 6 歲</strong>：由買票的大人陪同，免費搭乘。身高滿 115 公分的要出示身分證明。
+- <strong>6 歲以上</strong>：旅客須知寫明「一律全票收費」，沒有一般的兒童票。
+- <strong>高雄兒童卡</strong>：設籍高雄、6 歲以上未滿 12 歲可以[申辦兒童卡](https://service.krtc.com.tw/)（工本費 100 元），搭捷運原價 5 折。高雄市國小發的數位學生證也有兒童卡優惠。
+
+### 高雄輕軌：規定跟捷運一樣
+
+依[高雄輕軌旅客須知](https://www.krtc.com.tw/KLRT/regulations?id=3080d37ea96242579f14d8cdab6c6228)，輕軌同樣「一律全票收費」。未滿 6 歲由買票的大人陪同免費，身高滿 115 公分要出示身分證明。兒童卡在輕軌有沒有優惠，旅客須知沒有寫，可以打高雄捷運客服 07-793-8888 問。
+
 ## 家長常問
 
 ### 普通卡、優待卡、學生卡一樣嗎？
@@ -89,5 +127,10 @@ quickFacts:
 - [一般／優待卡線上記名申請](https://ezweb.easycard.com.tw/eccl2/apply.action)
 - [記名操作教學](https://ezweb.easycard.com.tw/eccl2/apply%21userGuide.action)
 - [記名申辦進度查詢](https://ezweb.easycard.com.tw/eccl2/apply%21Inquire.action)
+- [台鐵旅客運送契約（兒童票規定）](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572eb3f941795&subCode=8ae4cac3756b7b41017573ea6f5d195a&lang=zh_TW)
+- [高雄市區公車段次票價說明](https://www.ubus.com.tw/UrbanBus/UrbanBusNews/26070301/20260701_SectionalFareExplanation.pdf)
+- [高雄捷運旅客須知](https://www.krtc.com.tw/Guide/regulations?id=ae2699c603ab44e1ababb4708383f22e)
+- [高雄輕軌旅客須知](https://www.krtc.com.tw/KLRT/regulations?id=3080d37ea96242579f14d8cdab6c6228)
+- [高雄兒童卡申辦](https://service.krtc.com.tw/)
 
-<small>本文是我們 2026 年 12 月實際走一趟的經驗，櫃檯位置、庫存和申請流程可能調整，請以悠遊卡公司官網和現場公告為準。</small>
+<small>本文是我們 2026 年 12 月實際走一趟的經驗，櫃檯位置、庫存、申請流程和各交通工具的票價規定都可能調整，請以悠遊卡公司、台鐵、高雄市公車和高雄捷運的官網與現場公告為準。</small>
