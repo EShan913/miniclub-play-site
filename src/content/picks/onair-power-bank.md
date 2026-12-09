@@ -12,7 +12,7 @@ product:
 youtubeId: DQEz_s87oGs
 cover: /images/picks/onair-power-bank/cover.jpg
 coverMobile: /images/picks/onair-power-bank/cover-mobile.jpg
-coverAlt: 示意插畫：桌上的白色行動電源吸著手機，背面收著兩條扁線、左右兩側各收一條細線，旁邊有耳機、手錶和包包
+coverAlt: 示意插畫：桌上的白色長方形行動電源吸著手機，頂端有 Type-C 孔和按鍵，背面收著兩條扁線、左右兩側各收一條細線，旁邊有耳機、手錶和包包
 socialImage: /images/picks/onair-power-bank/cover-og.jpg
 verdict: 影片主打自帶四線與磁吸充電；容量、輸出及電芯款式請以實際選項與本體標示為準。
 bestFor:
