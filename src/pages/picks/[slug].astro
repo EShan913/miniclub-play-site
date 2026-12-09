@@ -26,7 +26,7 @@ const image = d.cover ?? (d.youtubeId ? ytThumb(d.youtubeId) : undefined);
 
 ---
 
-<Base title={d.title} description={d.description} image={image} type="article">
+<Base title={d.title} description={d.description} image={d.socialImage ?? image} type="article">
   <article>
     <header class="shell head">
       <nav class="crumbs" aria-label="麵包屑">

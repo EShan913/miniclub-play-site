@@ -21,6 +21,7 @@ const picks = defineCollection({
     }),
     youtubeId: z.string().optional(),
     cover: z.string().optional(), // 圖片網址或 /images/xxx.jpg；未填則用 YouTube 縮圖
+    socialImage: z.string().optional(), // 分享到社群用的 1200×630 圖；未填則用 cover
     verdict: z.string().optional(), // 一句話總結
     bestFor: z.array(z.string()).default([]),
     highlights: z.array(z.string()).default([]),

@@ -181,6 +181,7 @@ p { margin: 0; text-wrap: pretty; }
   border: 1px solid var(--line); box-shadow: var(--shadow);
 }
 .prose figure.narrow { max-width: 320px; margin-inline: auto; }
+.prose figure.infocard { max-width: 560px; margin-inline: auto; }
 .prose figcaption { margin-top: 12px; font-size: 14.5px; line-height: 1.7; color: var(--muted); text-align: center; }
 .prose code {
   font-size: 0.9em; background: var(--bg-deep); padding: 2px 7px; border-radius: 6px;

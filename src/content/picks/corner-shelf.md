@@ -8,6 +8,8 @@ featured: true
 product:
   name: 不鏽鋼轉角置物架（三層／四層）
 youtubeId: _tN9CVOrfyY
+cover: /images/picks/corner-shelf/cover.jpg
+socialImage: /images/picks/corner-shelf/cover-og.jpg
 verdict: 把浴室最難用的牆角變成三到四層收納；買之前先量好角落深度和高度，再決定層數。
 bestFor:
   - 浴室檯面、地上堆滿洗沐用品的人
@@ -43,6 +45,11 @@ affiliate:
   <figcaption>組裝中途：層架一層層往上加，三層或四層可依空間選擇。</figcaption>
 </figure>
 
+<figure class="infocard">
+  <img src="/images/picks/corner-shelf/assembly.jpg" alt="四步組裝示意圖：拆箱點零件、管柱一節節旋接、套上層架、靠牆角放穩" width="1200" height="1500" loading="lazy" decoding="async" />
+  <figcaption>依開箱影片畫的示意圖，實際安裝以包裝內的說明為準。</figcaption>
+</figure>
+
 ## 三層還是四層？尺寸參考
 
 影片字幕標示的尺寸（長 × 寬 × 高）：
@@ -52,12 +59,22 @@ affiliate:
 | 三層 | 約 30.5 × 23.5 × 76.5 cm |
 | 四層 | 約 30.5 × 23.5 × 107 cm |
 
+<figure class="infocard">
+  <img src="/images/picks/corner-shelf/size-comparison.png" alt="三層與四層尺寸比較：三層約 30.5×23.5×76.5 公分，四層約 30.5×23.5×107 公分，附牆角俯視示意" width="1200" height="1500" loading="lazy" decoding="async" />
+  <figcaption>兩款底部一樣大，差在高度。示意圖不是實際比例。</figcaption>
+</figure>
+
 賣場描述也是同樣的尺寸。另外幾點賣場有寫、沒寫的地方：
 
 - <strong>有寫</strong>：每層附掛勾，底部腳墊可以微調高度；黑色、不鏽鋼原色兩種。
 - <strong>沒寫</strong>：不鏽鋼的等級（例如 304 或 201）、每層可以承重幾公斤、要不要鎖在牆上。需要的話，下單前可以先問賣家。
 
 尺寸可能略有誤差。簡單的挑法：
+
+<figure class="infocard">
+  <img src="/images/picks/corner-shelf/before-buying.png" alt="買前先量 3 個地方：牆角兩邊各約 30 公分、可用高度、門片與走動空間" width="1200" height="1500" loading="lazy" decoding="async" />
+  <figcaption>下單前拿捲尺量這三處就不容易買錯。</figcaption>
+</figure>
 
 1. **先量牆角**：兩面牆各留出 30 cm 左右，且不擋到門、馬桶或淋浴拉門。
 2. **再看高度**：放在洗手台旁或淋浴區低處，三層通常就夠；要放沐浴用品、毛巾、清潔劑等較多東西，再考慮四層。
