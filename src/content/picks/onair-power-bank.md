@@ -10,6 +10,10 @@ product:
   name: ONAIR 三代自帶線磁吸行動電源
   brand: ONAIR
 youtubeId: DQEz_s87oGs
+cover: /images/picks/onair-power-bank/cover.jpg
+coverMobile: /images/picks/onair-power-bank/cover-mobile.jpg
+coverAlt: 示意插畫：桌上的自帶四條充電線行動電源，背面吸著手機，旁邊有耳機、手錶和包包
+socialImage: /images/picks/onair-power-bank/cover-og.jpg
 verdict: 影片主打自帶四線與磁吸充電；容量、輸出及電芯款式請以實際選項與本體標示為準。
 bestFor:
   - 包包裡不想塞一堆充電線的人

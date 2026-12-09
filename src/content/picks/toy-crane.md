@@ -9,6 +9,10 @@ product:
   name: EAPAO CT1052 合金工程吊車
   brand: EAPAO
 youtubeId: cHkVvd152_4
+cover: /images/picks/toy-crane/cover.jpg
+coverMobile: /images/picks/toy-crane/cover-mobile.jpg
+coverAlt: 示意插畫：戴黃色安全帽的小朋友在客廳用玩具吊車吊積木，旁邊有一台玩具拖吊車
+socialImage: /images/picks/toy-crane/cover-og.jpg
 verdict: 影片把真實工地觀察延伸成遊戲；下方兩個商品連結是不同玩具，規格請分別核對。
 bestFor:
   - 看到工程車就停下腳步的孩子
