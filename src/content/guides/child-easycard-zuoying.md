@@ -3,8 +3,9 @@ title: 兒童優待悠遊卡哪裡買？超商跑空後，我們在高鐵左營�
 description: 跑了好幾家超商和台鐵窗口都說沒有，最後在高鐵左營站 2 號出口的悠遊卡服務櫃檯買到兒童優待悠遊卡。整理出發前怎麼問現貨、買到後怎麼線上記名、怎麼查進度。
 pubDate: 2026-12-09
 updatedDate: 2026-12-09
-cover: /images/guides/child-easycard-zuoying/cover.svg
-coverAlt: 示意插畫：家長帶孩子到車站服務櫃檯詢問票卡
+cover: /images/guides/child-easycard-zuoying/cover.jpg
+coverMobile: /images/guides/child-easycard-zuoying/cover-mobile.jpg
+coverAlt: 示意插畫：家長帶孩子到高鐵 2 號出口附近的悠遊卡服務櫃檯購買兒童卡
 socialImage: /images/guides/child-easycard-zuoying/cover-og.png
 quickFacts:
   - label: 去哪買
