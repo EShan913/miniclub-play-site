@@ -9,6 +9,8 @@ product:
   name: 不鏽鋼轉角置物架（三層／四層）
 youtubeId: _tN9CVOrfyY
 cover: /images/picks/corner-shelf/cover.jpg
+coverMobile: /images/picks/corner-shelf/cover-mobile.jpg
+coverAlt: 示意插畫：浴室牆角的不鏽鋼轉角置物架，放著沐浴瓶和毛巾
 socialImage: /images/picks/corner-shelf/cover-og.jpg
 verdict: 把浴室最難用的牆角變成三到四層收納；買之前先量好角落深度和高度，再決定層數。
 bestFor:

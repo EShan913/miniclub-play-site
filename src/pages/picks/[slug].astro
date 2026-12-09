@@ -45,6 +45,7 @@ const image = d.cover ?? (d.youtubeId ? ytThumb(d.youtubeId) : undefined);
         <span>閱讀約 {readingMinutes(pick.body)} 分鐘</span>
       </p>
       {d.affiliate && <Disclosure />}
+      {d.cover && <figure class="cover"><picture>{d.coverMobile && <source media="(max-width: 600px)" srcset={d.coverMobile} width="1200" height="900" />}<img src={d.cover} alt={d.coverAlt ?? ""} width="1600" height="900" fetchpriority="high" /></picture></figure>}
     </header>
 
     <!-- 影片 + 重點總結 -->
@@ -131,6 +132,9 @@ const image = d.cover ?? (d.youtubeId ? ytThumb(d.youtubeId) : undefined);
   h1 { font-family: var(--font-serif); font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.2rem); line-height: 1.25; }
   .lede { font-size: 1.1rem; color: var(--ink-soft); }
   .meta { display: flex; gap: 16px; color: var(--muted); font-size: 14px; flex-wrap: wrap; }
+  .cover { margin: 14px 0 0; }
+  .cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-lift); }
+  @media (max-width: 600px) { .cover:has(source) img { aspect-ratio: 4 / 3; } }
 
   .summary { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 24px; align-items: start; }
   .sum-video :global(.yt-embed) { max-height: 680px; }
