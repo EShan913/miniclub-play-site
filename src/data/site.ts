@@ -10,6 +10,7 @@ export const site = {
 export const categories: Record<string, { name: string; blurb: string; emoji: string }> = {
   "tech-gear": { name: "3C 隨身", blurb: "行動電源、充電線與每天帶出門的小幫手", emoji: "🔋" },
   "kids-toys": { name: "親子玩具", blurb: "孩子玩得久、大人也看得順眼的玩具", emoji: "🧸" },
+  "home-storage": { name: "居家收納", blurb: "浴室、廚房和角落空間的收納小物", emoji: "🧺" },
 };
 
 // AI 主題：新增主題只要在這裡加一行
