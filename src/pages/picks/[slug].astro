@@ -177,7 +177,7 @@ const image = d.cover ?? (d.youtubeId ? ytThumb(d.youtubeId) : undefined);
   @media (max-width: 900px) {
     .summary { grid-template-columns: 1fr; }
     .sum-video { max-width: 360px; width: 100%; margin-inline: auto; }
-    .body-wrap { grid-template-columns: 1fr; }
+    .body-wrap { grid-template-columns: minmax(0, 1fr); }
     .side { display: none; }
   }
 </style>

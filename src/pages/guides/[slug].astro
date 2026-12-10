@@ -94,7 +94,7 @@ const articleSchema = {
   .back { padding-top: 48px; }
   .body-wrap:not(:has(.toc)) { grid-template-columns: minmax(0, 720px); }
   @media (max-width: 900px) {
-    .body-wrap { grid-template-columns: 1fr; }
+    .body-wrap { grid-template-columns: minmax(0, 1fr); }
     .toc { position: static; padding: 20px; border-radius: var(--radius); background: var(--green-soft); }
   }
   @media (max-width: 600px) {

@@ -98,7 +98,7 @@ const ogImage = d.cover ? new URL(d.cover, Astro.site).href : undefined;
   .ai-prose :global(h2) { scroll-margin-top: 100px; }
   .body-wrap:not(:has(.toc)) { grid-template-columns: minmax(0, 720px); }
   @media (max-width: 900px) {
-    .body-wrap { grid-template-columns: 1fr; }
+    .body-wrap { grid-template-columns: minmax(0, 1fr); }
     .toc { position: static; padding: 20px; border-radius: var(--radius); background: var(--ai-soft); }
   }
 </style>
